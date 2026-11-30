@@ -12,6 +12,7 @@ backend "s3" {
     region          =   "us-east-1"
     encrypt         =   true
     use_lockfile    =   true # Enables native S3 state locking
+    # dynamodb_table  = "terraform-locks" # Don't need when we have use_lockfile
     }
 }
 
