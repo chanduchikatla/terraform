@@ -54,8 +54,8 @@ resource "aws_security_group" "common" {
         Name = "${var.project}-${var.environment}-common"
     }
 
-      lifecycle {
-    create_before_destroy = true 
+    lifecycle {
+      create_before_destroy = true 
     }
 }
 
